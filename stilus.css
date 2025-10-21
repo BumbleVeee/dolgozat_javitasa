@@ -1,3 +1,7 @@
+*{
+    box-sizing: border-box; /*elem szélességébe beleszámít a padding és a border is*/
+}
+
 body{
     background: black url("kepek/black.png") repeat ;
 
@@ -20,12 +24,9 @@ body{
     padding: 10px;
 }
 
-.tarolo img{
-    float: right;
-}
-
-.torol{
-    clear: both;
+.kepesszoveg{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
 }
 
 .menu{
@@ -33,7 +34,9 @@ body{
 }
 
 #witcher{
-    width: 300px;
+    width: 100%;
+    padding: 20px;
+    border: 1px solid grey;
 }
 
 .lablec{
@@ -85,7 +88,8 @@ body{
         width: 100%;
         font-size: calc(10px + 4vw); /*viewport width, 100vw 1 képernyős széles*/
     }
-    .tartalom img{
-        float: none;
+    .kepesszoveg{
+        display: grid;
+        grid-template-columns: 1fr;
     }
 }
