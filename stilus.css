@@ -1,0 +1,91 @@
+body{
+    background: black url("kepek/black.png") repeat ;
+
+}
+
+.tarolo{
+    background: rgb(189, 188, 188);
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+}
+
+.fejlec{
+    background: red url(kepek/game.jpg);
+    color: whitesmoke;
+    height: 300px;
+}
+
+.tartalom{
+    padding: 10px;
+}
+
+.tarolo img{
+    float: right;
+}
+
+.torol{
+    clear: both;
+}
+
+.menu{
+    background-color: rgb(114, 114, 114);
+}
+
+#witcher{
+    width: 300px;
+}
+
+.lablec{
+    background-color: rgb(240, 197, 7);
+    text-align: center;
+    padding: 10px;
+}
+
+/*menü fromázása*/
+.menu ul{
+    margin: 0;
+    padding:0;
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: 100px 100px;
+}
+
+.menu li{
+    padding: 10px;
+    border-right: 1px solid whitesmoke;
+    text-align: center;
+}
+
+.menu a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.menu li:hover{
+    background-color: blueviolet;
+}
+
+
+
+#aktiv{
+    background-color: rgb(231, 146, 17);
+}
+
+.fejlec{
+    padding-top: 200px;
+    padding-left: 50px;
+}
+
+@media screen and (max-width:500px) {
+    .menu ul{
+        grid-template-columns: 1fr;
+    }
+    .tarolo{
+        width: 100%;
+        font-size: calc(10px + 4vw); /*viewport width, 100vw 1 képernyős széles*/
+    }
+    .tartalom img{
+        float: none;
+    }
+}
